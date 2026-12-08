@@ -1,0 +1,14 @@
+{
+  "order": "school-22",
+  "responses": {
+    "bank": {
+      "invoice_url": "https://bank.invalid/i/22",
+      "pdf_url": "https://bank.invalid/r/22"
+    },
+    "wallet": {
+      "checkout": {
+        "link": "https://wallet.invalid/i/22"
+      }
+    }
+  }
+}

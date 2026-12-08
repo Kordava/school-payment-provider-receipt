@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "provider": "bank",
+      "order": "school-22",
+      "payment_url": "https://bank.invalid/i/22",
+      "receipt_url": "https://bank.invalid/r/22"
+    },
+    {
+      "provider": "wallet",
+      "order": "school-22",
+      "payment_url": "https://wallet.invalid/i/22"
+    }
+  ]
+}
